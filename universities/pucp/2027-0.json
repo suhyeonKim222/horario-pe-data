@@ -2099,38 +2099,6 @@
       ]
     },
     {
-      "course_code": "1GES34",
-      "credits": 3.0,
-      "faculty": "GESTIÓN Y ALTA DIRECCIÓN",
-      "name": "GESTIÓN DE INTERMEDIARIOS FINANCIEROS",
-      "sections": [
-        {
-          "horario_code": "1201",
-          "modality": "VIRTUAL",
-          "professors": [],
-          "section_id": "1GES34-1201",
-          "sessions": [
-            {
-              "building": null,
-              "day": 2,
-              "end_min": 600,
-              "room": null,
-              "start_min": 420,
-              "type": "CLASE"
-            },
-            {
-              "building": null,
-              "day": 5,
-              "end_min": 600,
-              "room": null,
-              "start_min": 420,
-              "type": "CLASE"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "course_code": "1GES50",
       "credits": 1.0,
       "faculty": "GESTIÓN Y ALTA DIRECCIÓN",
@@ -7465,8 +7433,37 @@
       ]
     }
   ],
-  "data_version": 3,
-  "generated_at": "2026-12-01T14:58:23-05:00",
+  "data_version": 4,
+  "faculties": [
+    "ARQUITECTURA Y URBANISMO",
+    "ARTE Y DISEÑO",
+    "ARTES ESCÉNICAS",
+    "CEPREPUC",
+    "CICLO INICIAL",
+    "CIENCIAS CONTABLES",
+    "CIENCIAS E INGENIERIA",
+    "CIENCIAS SOCIALES",
+    "CIENCIAS Y ARTES DE LA COMUN.",
+    "CONSORCIO DE UNIVERSIDADES",
+    "CTRO.PERU. AUDICION.LENGUAJE",
+    "DERECHO",
+    "EDUCACION",
+    "ESC GOBIERNO Y POLÍT PÚBLICAS",
+    "ESCUELA DE DANZA CONTEMPORANEA",
+    "ESCUELA DE ESTUDIOS ESPECIALES",
+    "ESCUELA DE FORMA. MAGIST.",
+    "ESCUELA DE MÚSICA",
+    "ESCUELA DE POSGRADO",
+    "ESCUELA DE TEATRO",
+    "ESTUDIOS GENERALES CIENCIAS",
+    "ESTUDIOS GENERALES LETRAS",
+    "GASTRONOMÍA, HOTELERÍA Y TURISMO",
+    "GESTIÓN Y ALTA DIRECCIÓN",
+    "LETRAS Y CIENCIAS HUMANAS",
+    "PSICOLOGÍA",
+    "TRABAJO SOCIAL"
+  ],
+  "generated_at": "2026-12-01T15:15:30-05:00",
   "term_id": "2027-0",
   "university_id": "pucp"
 }
