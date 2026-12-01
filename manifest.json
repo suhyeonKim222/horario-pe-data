@@ -7,9 +7,9 @@
       "short_name": "PUCP",
       "terms": [
         {
-          "data_version": 2,
+          "data_version": 3,
           "label": "Verano 2027-0",
-          "sha256": "ed6eac06c71d41668b3c6723fb0b3a32c8201196673837c5872409d5ccd3beb5",
+          "sha256": "f3e1c8bbe1ed96744b14a0cb11d236045d04c47be65d3a3a254bf98bc6ccf155",
           "size_bytes": 182279,
           "term_id": "2027-0",
           "url": "universities/pucp/2027-0.json"
@@ -40,5 +40,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-01T14:35:47-05:00"
+  "updated_at": "2026-12-01T14:58:23-05:00"
 }
